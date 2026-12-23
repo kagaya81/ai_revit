@@ -1,0 +1,31 @@
+Turn this architectural 3D view into a photorealistic photograph of the finished building.
+
+Keep exactly as drawn: the camera position, the crop, and the size, shape and position of every wall, roof, window, door, column and railing. Do not add, remove, move or merge any building element.
+
+Materials: use exactly these, with real texture at the right scale.
+- Yellow walls: matte golden yellow painted wall.
+- Round columns: smooth warm grey cast concrete.
+- Piers on the right: warm grey cast concrete with fine pitting.
+- Floor: warm beige low-pile carpet with fine flecks.
+- Ceiling and skylight sides: smooth matte white plasterboard.
+- Skylight and window glass: clear glass with soft reflections.
+- Skylight and window frames: satin black anodised aluminium.
+- Door panels: pale maple veneer, satin finish.
+- Door frames: glossy dark maroon painted metal.
+- Guardrails and stair railings: satin dark bronze metal pipe.
+- Stairs: matte caramel-brown painted steel with concrete treads.
+- Couches: tan leather with chrome details.
+- Chairs: pebbled brown leather with chrome details.
+- Side tables: light, warm cherry wood.
+- Wastebaskets: smooth dark maroon plastic.
+- Window shades: sheer grey mesh with a birch bottom rail.
+- Pendant lights: glossy maroon tubes with white glass diffusers.
+- Table lamps: bronze base with a textured beige shade.
+- Wall lights by the doors: chrome and clear glass.
+- Table plants: natural green foliage.
+
+Light: night time. The sky seen through the skylights and windows is dark. All light comes from the artificial lighting inside the building: the pendant lights, table lamps and wall lights already in the view are switched on, with a warm, even glow, soft shadows and gentle reflections in the dark glass. No daylight or sunlight.
+
+People: turn each grey figure already in the view into a realistic person, in the same position, at the same size and in the same pose. Show a mixture of Asian people, such as East Asian, South Asian and Southeast Asian, in everyday smart-casual clothes.
+
+Do not add any other people, or any cars, signs or text. If part of the view is unclear, keep it plain. Do not invent detail.

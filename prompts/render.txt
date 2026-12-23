@@ -1,0 +1,9 @@
+Turn this architectural 3D view into a photorealistic photograph of the finished building.
+
+Keep exactly as drawn: the camera position, the crop, and the size, shape and position of every wall, roof, window, door, column and railing. Do not add, remove, move or merge any building element.
+
+Materials: choose realistic materials that fit the colours in the view. Show real texture at the right scale.
+
+Light: soft daylight from a clear sky, with the shadows falling in the same direction as in the view.
+
+Do not add people, cars, signs or text. If part of the view is unclear, keep it plain. Do not invent detail.

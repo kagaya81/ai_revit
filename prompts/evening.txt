@@ -1,0 +1,7 @@
+Turn this architectural 3D view into a photograph taken about twenty minutes after sunset.
+
+Keep exactly as drawn: the camera position, the crop, and the size, shape and position of every building element. Do not add, remove or move anything.
+
+Light: deep blue sky, warm light from inside the rooms that have windows, soft light on the ground near the entrance. No direct sun. Do not add light fittings that are not in the view.
+
+No people, cars, signs or text.

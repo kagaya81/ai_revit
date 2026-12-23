@@ -1,0 +1,10 @@
+time,view,prompt,size,est_usd,result
+2026-12-18T15:16:23,racadvancedsampleproject.jpg,prompts/render.txt,2K,0,"FAILED: Error code: 400 - {'error': {'message': ""The value 'image/png' is not supported for 'response_format.mime_type' in v1, it is available in v1beta. Change your version to v1beta to use this (https://ai.google.dev/gemini-api/docs/api-versions). Supported values: 'image/jpeg'."", 'code': 'invalid_request'}}"
+2026-12-18T15:23:36,racadvancedsampleproject.jpg,prompts/render.txt,2K,0.053,ok
+2026-12-18T15:26:16,from parking area.jpg,prompts/render.txt,2K,0.053,ok
+2026-12-18T15:30:37,from parking area v2.png,prompts/render.txt,2K,0.053,ok
+2026-12-18T15:33:42,courtyard.png,prompts/render.txt,2K,0.053,ok
+2026-12-18T15:55:27,03 - Floor Public - Night Rendering.png,prompts/evening.txt,1K,0.036,ok
+2026-12-18T15:55:59,courtyard.png,prompts/evening.txt,1K,0.036,ok
+2026-12-18T15:56:11,from parking area v2.png,prompts/evening.txt,1K,0.036,ok
+2026-12-23T00:15:38,Project1-3D.png,prompts/render.txt,2K,0.053,ok
